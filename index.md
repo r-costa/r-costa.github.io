@@ -16,7 +16,7 @@ to [Systems Biology](https://systemsbiology.org/about/what-is-systems-biology/) 
 modeling approaches including [ODE-based](https://doi.org/10.1039/C3MB70265K), [constraint-based](https://doi.org/10.1016/j.ymben.2012.01.003), [data-driven](https://doi.org/10.1016/j.csbj.2023.10.002) and [hybrid approaches](https://doi.org/10.1016/j.biosystems.2010.03.001) in close collaboration 
 with experimental groups. I also belong to a [consortium of researchers](https://d-nb.info/1115726978/34) interested in whole-cell 
 modelling using openly available softwares and standards. More recently, my research activities has expanded and I developed an interest in the [data science](https://www.ibm.com/topics/data-science) field, with emphasis in systems engineering techniques (such as [machine learning](https://doi.org/10.1016/j.compbiomed.2022.105443) algorithms and [data mining](https://doi.org/10.1371/journal.pone.0276253)) for (bio)chemical & biomedical data analysis, as well as [hybrid mechanistic/ML]( https://doi.org/10.3389/fbioe.2023.1237963) methods in order to improve (bio)process outcomes. Moreover, I am currently involving on the regular maintenance of 
-[*Ki*MoSys](https://www.kimosys.org), a database for quantitative kinetic models, and [IPOscore](https://www.iposcore.org/), a web-based platform for assisting clinical decisions in the oncology domain.
+[*Ki*MoSys](https://www.kimosys.org), a database for quantitative kinetic models, [IPOscore](https://www.iposcore.org/), a web-based platform for assisting clinical decisions in the oncology domain and [HYBpy](https://www.hybpy.com/), a tool for hybrid modeling of bioprocesses and biological systems.
 
 **Key-terms of research:** Systems Biology modeling, optimization, industrial biotechnology, (bio)process&systems engineering, bioinformatics, metabolism, (bio)process digitalization, automation, computational medicine&biology, medical systems biology, systems biotechnology, data management, Bioindustry 4.0, metabolic engineering, data analytics, bioengineering
 
@@ -40,7 +40,7 @@ We are working on computational solutions to address biotechnological, (bio)chem
 
 > - [P3] Gonçalves, D., Henriques, R., Costa, R.S. *Predicting metabolic fluxes from omics data via machine learning: Moving from knowledge-driven towards data-driven approaches*. Computational and Structural Biotechnology Journal, 21, 4960-4973, (2023), doi: [10.1016/j.csbj.2023.10.002](https://doi.org/10.1016/j.csbj.2023.10.002), [CODE](https://github.com/dmgoncal/omics2flux)
 
-> - [P4] J. Pinto, J. Ramos, R. S. Costa & R. Oliveira. *Hybrid Deep Modeling of a GS115 (Mut+) Pichia pastoris Culture with State–Space Reduction*. Fermentation, 9(7), 643, (2023), doi: [10.3390/fermentation9070643](https://doi.org/10.3390/fermentation9070643)
+> - [P4] M. k. Thirugnanasambandam, J. Pinto, E. Moskovkina, R. S. Costa & R. Oliveira. *A Physics-Informed Neural Network (PINN) framework for generic bioreactor modelling*. Computers & Chemical Engineering, 109354, (2025), doi: [10.1016/j.compchemeng.2025.109354](https://doi.org/10.1016/j.compchemeng.2025.109354)
 
 > - [P5] Patrício, A., Costa, R.S. & Henriques, R. *Pattern‐centric transformation of omics data grounded on discriminative gene associations aids predictive tasks in TCGA while ensuring interpretability*. Biotechnology and Bionegineering, 1-12, (2024), doi: [10.1002/bit.28758](https://doi.org/10.1002/bit.28758)
 
