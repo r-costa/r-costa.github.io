@@ -26,9 +26,9 @@ We are working on computational solutions to address biotechnological, (bio)chem
 
 ☛ Mathematical models of microbial metabolism for sustainable biotechnological applications ([P1], [P6], [P9], [P10]).
 
-☛ Modeling, optimization & automation of bioprocesses and biosystems ([P3], [P4], [P8], [P11]).
+☛ Modeling, optimization & automation of bioprocesses and biosystems ([P4], [P8], [P11]).
 
-☛ Computational tools and methods (machine learning and data mining) to analyse big-datasets coming from diverse sources (e.g., (bio)chemical data [P2], environmental [P7] and clinical/biomedical data [P5]).
+☛ Computational tools and methods (machine learning and data mining) to analyse big-datasets coming from diverse sources (e.g., (bio)chemical data [P2] [P3], environmental [P7] and clinical/biomedical data [P5]).
 
 **Interested in applying computational approaches to biotechnological and biomedical challenges? <a href="mailto:rs.costa@fct.unl.pt">Please Contact me</a>**
 
